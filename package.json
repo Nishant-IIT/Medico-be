@@ -1,9 +1,11 @@
 {
-  "dependencies": {
-    "@supabase/supabase-js": "2.111.0"
-  },
-  "devDependencies": {
-    "@types/node": "26.1.2",
-    "typescript": "7.0.2"
+  "name": "medico-be",
+  "version": "1.0.0",
+  "scripts": {
+    "env:local": "cp .env.local .env && echo '✅ Switched to LOCAL environment'",
+    "env:dev": "cp .env.dev .env && echo '✅ Switched to DEV environment (nauqnujgskagvsejabzu)'",
+    "env:be": "cp .env.be .env && echo '✅ Switched to BE environment (adwczysiqqjzbxgzktrk)'",
+    "link:dev": "supabase link --project-ref nauqnujgskagvsejabzu && npm run env:dev",
+    "link:be": "supabase link --project-ref adwczysiqqjzbxgzktrk && npm run env:be"
   }
 }
